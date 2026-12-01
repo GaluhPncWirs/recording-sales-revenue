@@ -1,9 +1,12 @@
-function App() {
+import ListNavbar from "../../components/global/navbar/listNavbar";
+
+function Dashboard() {
   return (
     <div>
-      <h1 className="text-red-300">hello dunia</h1>
+      <h1>Dashboard</h1>
+      <ListNavbar />
     </div>
   );
 }
 
-export default App;
+export default Dashboard;

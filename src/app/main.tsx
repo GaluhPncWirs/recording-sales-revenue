@@ -3,6 +3,7 @@ import { createRoot } from "react-dom/client";
 import "./index.css";
 import App from "./dashboard/page.tsx";
 import { createBrowserRouter, RouterProvider } from "react-router";
+import { TooltipProvider } from "../components/ui/tooltip.tsx";
 
 const root = document.getElementById("root") as HTMLElement;
 
@@ -15,6 +16,8 @@ const router = createBrowserRouter([
 
 createRoot(root).render(
   <StrictMode>
-    <RouterProvider router={router} />
+    <TooltipProvider>
+      <RouterProvider router={router} />
+    </TooltipProvider>
   </StrictMode>,
 );
