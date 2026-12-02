@@ -21,7 +21,7 @@ export function AppSidebar() {
   return (
     <Sidebar side="left" collapsible="icon" variant="inset">
       <SidebarHeader>
-        <div className="flex gap-1 items-center mb-2 group-data-[collapsible=icon]:flex-col-reverse">
+        <div className="flex gap-1 items-center group-data-[collapsible=icon]:flex-col-reverse">
           {/* <Image
                         src="/images/globalImg/logo-perusahaan.svg"
                         alt="logo"
@@ -49,7 +49,7 @@ export function AppSidebar() {
                     to={item.path}
                     className="flex items-center gap-x-2"
                   >
-                    <Icon className="size-6 shrink-0" />
+                    <Icon />
                     <span>{item.label}</span>
                   </Link>
                 </SidebarMenuButton>
@@ -61,7 +61,7 @@ export function AppSidebar() {
 
       <SidebarFooter>
         <SidebarMenu>
-          <SidebarMenuItem>
+          <SidebarMenuItem className="flex gap-x-1 items-center">
             <SidebarMenuButton>
               <User2 /> Username
             </SidebarMenuButton>

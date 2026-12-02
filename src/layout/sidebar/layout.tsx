@@ -8,11 +8,13 @@ import {
 function SidebarLayout({ children }: { children: React.ReactNode }) {
   return (
     <SidebarProvider>
-      <main className="flex gap-1 text-color-primary max-w-7xl mx-auto">
+      <main className="flex max-w-7xl mx-auto w-full">
         <AppSidebar />
         <SidebarInset>
-          <SidebarTrigger />
-          {children}
+          <div className="px-5 py-3">
+            <SidebarTrigger className="mb-2" />
+            {children}
+          </div>
         </SidebarInset>
       </main>
     </SidebarProvider>
