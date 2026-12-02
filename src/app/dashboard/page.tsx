@@ -1,10 +1,11 @@
-import ListNavbar from "../../components/global/navbar/listNavbar";
+import SidebarLayout from "../../layout/sidebar/layout";
 
 function Dashboard() {
   return (
-    <div>
-      <h1>Dashboard</h1>
-      <ListNavbar />
+    <div className="flex gap-1 text-color-primary max-w-7xl mx-auto">
+      <SidebarLayout>
+        <h1>Dashboard</h1>
+      </SidebarLayout>
     </div>
   );
 }

@@ -1,16 +1,16 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import "./index.css";
-import App from "./dashboard/page.tsx";
 import { createBrowserRouter, RouterProvider } from "react-router";
 import { TooltipProvider } from "../components/ui/tooltip.tsx";
+import Dashboard from "./dashboard/page.tsx";
 
 const root = document.getElementById("root") as HTMLElement;
 
 const router = createBrowserRouter([
   {
     path: "/",
-    element: <App />,
+    element: <Dashboard />,
   },
 ]);
 
